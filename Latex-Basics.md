@@ -1,3 +1,11 @@
+# Basic Commands
+
+`TODO`
+
+# Images and Tables
+
+`TODO`
+
 # References and labels
 
 All the referenced should be stored inside the `bibliography/` folder.
