@@ -1,6 +1,6 @@
-# Managing references
+# References and labels
 
-All the references should be stored inside the `bibliography/` folder.
+All the referenced should be stored inside the `bibliography/` folder.
 
 ## BibTex Entry Types
 
