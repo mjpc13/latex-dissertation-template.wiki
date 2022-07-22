@@ -5,3 +5,7 @@ Welcome to the latex-dissertation-template wiki! This is a public latex template
 ## Github + VSCode
 
 This is the preferred way to use this template. 
+
+## Overleaf
+
+# Template Structure
