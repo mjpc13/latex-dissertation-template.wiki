@@ -8,4 +8,6 @@ This is the preferred way to use this template.
 
 ## Overleaf
 
+## Initial Configuration
+
 # Template Structure
