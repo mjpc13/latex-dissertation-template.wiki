@@ -1,1 +1,1 @@
-# Automation with Tags and GitHub Workflow
+# Automation with Tags and GitHub Actions
