@@ -2,9 +2,21 @@ Welcome to the latex-dissertation-template wiki! This is a public latex template
 
 # Getting Started
 
+To get started, simply click on the "Use this template" button on the repository page to create a new repository based on this template. This feature allows you to easily fork the project, creating your own copy that you can modify and customize without affecting the original template. It provides a clean starting point for your dissertation, saving you valuable time and effort.
+
 ## Overleaf
 
-Download the repository (`code -> Download ZIP`) and import the files and folders over to Overleaf.
+To start using the latex-dissertation-template in Overleaf, follow these steps:
+
+1. Download the repository by clicking on the "code" button and selecting "Download ZIP". This will download a compressed file containing all the template files to your local machine.
+2. Open Overleaf in your web browser and log in to your account (or create a new account if you don't have 
+3. Once logged in, click on the "New Project" button on the top left corner of the Overleaf 
+4.In the "New Project" menu, select the "Upload Project" 
+5. Choose the downloaded ZIP file from step 1 and upload it to Overleaf. Overleaf will automatically extract the contents of the ZIP file and create a new project based on the template.
+
+You can now start working on your dissertation using the template in Overleaf. The files and folders from the template will be available in the left-hand file browser pane, and you can edit them using the built-in LaTeX editor.
+
+By following these steps, you can quickly set up the latex-dissertation-template in Overleaf and leverage its collaborative features and online editing capabilities for a seamless writing experience.
 
 ## Initial Configuration
 
@@ -31,8 +43,8 @@ The structure of this template is organized in the following fashion:
 This is as simple as one can get. 
 
 The [main.tex](https://github.com/mjpc13/latex-dissertation-template/blob/main/main.tex) is used to:
-- Hold all the configurations (Formating options, styling options etc...)
-- Hold the informations regarding your dissertation (Title, your name, supervisor etc...)
+- Hold all the configurations (Formatting options, styling options etc...)
+- Hold the information regarding your dissertation (Title, your name, supervisor etc...)
 - Import the Chapter files (you have to import the chapters into the `main.tex` for them to compile)
 - Import references and appendix
 
