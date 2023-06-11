@@ -2,7 +2,7 @@ Welcome to the latex-dissertation-template wiki! This is a public latex template
 
 # Getting Started
 
-To get started, simply click on the "Use this template" button on the repository page to create a new repository based on this template. This feature allows you to easily fork the project, creating your own copy that you can modify and customize without affecting the original template. It provides a clean starting point for your dissertation, saving you valuable time and effort.
+To get started, simply click on the **"Use this template"** (**DON'T FORK THE REPOSITORY UNLESS YOU WANT TO CONTRIBUTE**) button on the repository page to create a new repository based on this template. This feature allows you to easily fork the project, creating your own copy that you can modify and customize without affecting the original template. It provides a clean starting point for your dissertation, saving you valuable time and effort.
 
 ## Overleaf
 
