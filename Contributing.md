@@ -1,5 +1,3 @@
-Contributing
-
 Thank you for your interest in contributing to the development and improvement of our LaTeX template for dissertations at the University of Coimbra. We welcome any suggestions, bug reports, or enhancements from our users. By working together, we can make the template even more useful and reliable for everyone.
 
 # Bug Reports
