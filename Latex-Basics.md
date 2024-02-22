@@ -76,6 +76,30 @@ LaTeX provides comprehensive support for creating tables with various formatting
 ```
 In this example, the tabular environment is used to define the table structure. The `|` characters create vertical lines, and `c` indicates centered column alignment. The `\caption` command adds a caption to the table, and the `\label` command assigns a label
 
+## Tables with booktabs package
+Simple example:
+
+```latex
+\begin{table}[htbp]
+  \centering
+  \caption{Gravimetric analysis of silver halides in a 1.27-mL sample of sea water.}
+    \begin{tabular}{lccccc}
+        \toprule
+          Qty of Sample                & A             & B             & C             & D      & Avg             \\
+        \midrule
+          Mass (g)                     & 1.399         & 1.32          & 1.328         & 1.408  & 1.364           \\
+          Density (g/mL)               & 1.10          & 1.04          & 1.05          & 1.109  & 1.07            \\
+          Mass w/ Precipitate (g)      & 13.443        & 13.401        & 13.348        & ---    & 13.397          \\
+          Mass AgCl (\num{e-2} g)      & 9.0           & 9.2           & 8.7           & ---    & 8.9             \\
+          Moles AgCl (\num{e-4} mol)   & 6.28          & 6.42          & 6.08          & ---    & 6.50            \\
+        \bottomrule
+    \end{tabular}
+  \label{tab:grav1}
+\end{table}
+```
+
+Check the complete tutorial [here](https://lazyscientist.wordpress.com/2021/07/23/make-better-tables-in-latex-using-booktabs/).
+
 # References and labels
 
 LaTeX allows you to create cross-references within your document using references and labels. References enable you to refer to numbered elements like sections, figures, tables, or equations, while labels assign unique identifiers to these elements.
